@@ -49,7 +49,7 @@ mkdir -p out
 javac -d out -sourcepath src $(find src -name "*.java")
 ```
 
-### 2. Executar com os argumentos da DIO
+### 2. Executar com os argumentos
 ```bash
 java -cp out Main \
   0,0;4,false 1,0;7,false 2,0;9,true 3,0;5,false 4,0;8,true 5,0;6,true 6,0;2,true 7,0;3,false 8,0;1,false \
@@ -103,8 +103,4 @@ col,row;value,fixed
 
 ---
 
-## 🔗 Referências
-
-- Repositório original DIO: https://github.com/digitalinnovationone/sudoku
-- Branch com interface gráfica: https://github.com/digitalinnovationone/sudoku/tree/ui
 # sudoku
